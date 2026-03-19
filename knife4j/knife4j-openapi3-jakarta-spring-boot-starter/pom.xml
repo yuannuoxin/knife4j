@@ -4,9 +4,9 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>com.github.xiaoymin</groupId>
+        <groupId>io.github.yuannuoxin</groupId>
         <artifactId>knife4j</artifactId>
-        <version>4.6.0-SNAPSHOT</version>
+        <version>4.5.0.1-SNAPSHOT</version>
     </parent>
 
     <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
@@ -28,12 +28,12 @@
             <optional>true</optional>
         </dependency>
         <dependency>
-            <groupId>com.github.xiaoymin</groupId>
+            <groupId>io.github.yuannuoxin</groupId>
             <artifactId>knife4j-core</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>com.github.xiaoymin</groupId>
+            <groupId>io.github.yuannuoxin</groupId>
             <artifactId>knife4j-openapi3-ui</artifactId>
             <version>${project.version}</version>
         </dependency>

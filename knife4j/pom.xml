@@ -3,9 +3,9 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>com.github.xiaoymin</groupId>
+    <groupId>io.github.yuannuoxin</groupId>
     <artifactId>knife4j</artifactId>
-    <version>4.6.0-SNAPSHOT</version>
+    <version>4.5.0.1-SNAPSHOT</version>
     <modules>
         <module>knife4j-core</module>
         <module>knife4j-dependencies</module>
@@ -14,7 +14,7 @@
         <module>knife4j-openapi2-spring-boot-starter</module>
         <module>knife4j-openapi3-spring-boot-starter</module>
         <module>knife4j-aggregation-spring-boot-starter</module>
-        <module>knife4j-aggregation-jakarta-spring-boot-starter</module>
+<!--        <module>knife4j-aggregation-jakarta-spring-boot-starter</module>-->
         <module>knife4j-openapi3-jakarta-spring-boot-starter</module>
         <module>knife4j-gateway-spring-boot-starter</module>
         <module>knife4j-openapi3-webflux-spring-boot-starter</module>
@@ -28,9 +28,9 @@
     </description>
     <developers>
         <developer>
-            <id>xiaoym</id>
-            <name>肖玉民</name>
-            <email>xiaoymin@foxmail.com</email>
+            <id>yuannuoxin</id>
+            <name>我</name>
+            <email>3339694043@qq.com</email>
             <roles>
                 <role>Java Development Engineer</role>
             </roles>
@@ -78,9 +78,9 @@
         </license>
     </licenses>
     <scm>
-        <connection>scm:git@gitee.com:xiaoym/knife4j.git</connection>
-        <developerConnection>scm:git@gitee.com:xiaoym/knife4j.git</developerConnection>
-        <url>git@gitee.com:xiaoym/knife4j.git</url>
+        <connection>scm:git@gitee.com:yuannuoxin/knife4j.git</connection>
+        <developerConnection>scm:git@gitee.com:yuannuoxin/knife4j.git</developerConnection>
+        <url>git@gitee.com:yuannuoxin/knife4j.git</url>
     </scm>
     <distributionManagement>
         <snapshotRepository>
@@ -111,19 +111,19 @@
     <dependencyManagement>
         <dependencies>
             <dependency>
-                <groupId>com.github.xiaoymin</groupId>
+                <groupId>io.github.yuannuoxin</groupId>
                 <artifactId>knife4j-core</artifactId>
-                <version>4.6.0-SNAPSHOT</version>
+                <version>4.5.0.1-SNAPSHOT</version>
             </dependency>
             <dependency>
-                <groupId>com.github.xiaoymin</groupId>
+                <groupId>io.github.yuannuoxin</groupId>
                 <artifactId>knife4j-openapi2-ui</artifactId>
-                <version>4.6.0-SNAPSHOT</version>
+                <version>4.5.0.1-SNAPSHOT</version>
             </dependency>
             <dependency>
-                <groupId>com.github.xiaoymin</groupId>
+                <groupId>io.github.yuannuoxin</groupId>
                 <artifactId>knife4j-openapi3-ui</artifactId>
-                <version>4.6.0-SNAPSHOT</version>
+                <version>4.5.0.1-SNAPSHOT</version>
             </dependency>
             <!-- https://mvnrepository.com/artifact/cn.hutool/hutool-all -->
             <dependency>
